@@ -1,16 +1,7 @@
 # our_meals
 
-A new Flutter project.
+Manage your meals as a team - selecting meals, shopping, cookng, etc.
 
-## Getting Started
+[Notes](https://docs.google.com/document/d/1II9kccvUme1lf68OWmuR-iAC_pb4X3UZxizkO-Si6Es/edit?usp=sharing)
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Uses the cloud function [google_shopping_list_scraper](https://github.com/Adventures-In/google_shopping_list_scraper)
